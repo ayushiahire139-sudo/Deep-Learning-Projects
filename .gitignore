@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights & checkpoints
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.weights.h5
+saved_models/
+logs/
+tensorboard/
+
+# Jupyter & datasets
+.ipynb_checkpoints/
+*.csv
+*.zip
+data/raw/
+
+# Secrets & environment
+.env
+.env.*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
